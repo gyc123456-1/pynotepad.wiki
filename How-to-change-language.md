@@ -1,3 +1,3 @@
-1. ### Open the program, click "File", "Plugins", then select your plugin, and click "Enable".
-2. ### Select the language you want, click "Enable", usually no window will pop up, if a window pops up, please close the window or click "No", do not enable, and ask the author for the language pack, my email: gycself@gmail.com
-3. ### If there are no problems, restart the program and your selected language will take effect.
+1. Open the program, click "File", "Plugins", then select your plugin, and click "Enable".
+2. Select the language you want, click "Enable", usually no window will pop up, if a window pops up, please close the window or click "No", do not enable, and ask the author for the language pack, my email: gycself@gmail.com
+3. If there are no problems, restart the program and your selected language will take effect.
