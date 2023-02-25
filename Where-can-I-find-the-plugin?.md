@@ -1,0 +1,1 @@
+You may find plugins shared by other users in the [discussion](https://github.com/gyc123456-1/pynotepad/discussions), but the security of these plugins is not guaranteed. Don't worry, "plugin store" function will be launched in the future version
