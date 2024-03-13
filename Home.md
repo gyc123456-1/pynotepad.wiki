@@ -1,8 +1,2 @@
-You may be looking for:
-[Installation of plugin](https://github.com/gyc123456-1/pynotepad/wiki/Installation-of-plugin)
-
-[Where can I find the plugin?](https://github.com/gyc123456-1/pynotepad/wiki/Where-can-I-find-the-plugin%3F)
-
-
-
-Sorry, there's only so much for now.
+# 插件开发手册
+此wiki将教你开发pynotepad的插件，软件更新后教程可能更新不及时，请耐心等待
